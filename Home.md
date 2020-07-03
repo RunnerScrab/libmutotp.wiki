@@ -4,7 +4,8 @@ libMUTOTP is a C library designed to bring easy Two-Factor Authentication to
 MU*s and other text mode applications.
 
 The library can generate TOTP QR codes in ANSI graphics, which you can display
-on most ANSI-compatible virtual terminals or MU* clients.
+on most ANSI-compatible virtual terminals or MU* clients. The QR codes are smaller
+than 80x40 characters.
 
 Your users can use any TFA app like "Authenticator", to scan ANSI QR codes
 and generate one-time passwords with. OTPs can be between 1 and 8 digits long,
