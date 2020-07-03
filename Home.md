@@ -54,3 +54,6 @@ int otp = compute_totp(secret, secretlen, now, 30, 6);
 printf("Current otp code: %06d\n", otp);
 
 ```
+
+# Licenses
+libmutotp is licensed under the LGPL 2.1. Its SHA1 code was written by Steve Reid and is in public domain.
